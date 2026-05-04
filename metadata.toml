@@ -1,0 +1,50 @@
+#:schema https://raw.githubusercontent.com/yunanwg/brilliant-CV/main/metadata.toml.schema.json
+
+language = "en"
+
+[layout]
+    awesome_color = "skyblue"
+    before_section_skip = "1pt"
+    before_entry_skip = "1pt"
+    before_entry_description_skip = "1pt"
+    paper_size = "a4"
+
+    [layout.fonts]
+        regular_fonts = ["Source Sans 3"]
+        header_font = "Roboto"
+
+    [layout.header]
+        header_align = "left"
+        display_profile_photo = true
+        profile_photo_radius = "50%"
+        info_font_size = "10pt"
+
+    [layout.entry]
+        display_entry_society_first = true
+        display_logo = false
+
+    [layout.footer]
+        display_page_counter = false
+        display_footer = true
+
+
+[inject]
+    injected_keywords_list = ["Senior Software Engineer", "AI", "Multi-Agent Systems", "LLM", "Claude", "Real-Time", "LiveKit", "Flutter", "Rust", "WebAssembly", "Full Stack", "Mobile", "TypeScript", "Python"]
+
+[personal]
+    first_name = "Nicholas"
+    last_name = "Meinhold"
+
+    [personal.info]
+        github = "nickmeinhold"
+        phone = "+61 447 591 141"
+        email = "nick@enspyr.co"
+        linkedin = "nicholas-meinhold-3864b812"
+        homepage = "enspyr.co"
+        location = "Melbourne, VIC"
+
+
+[lang.en]
+    header_quote = "Senior Software Engineer · AI & Multi-Agent Systems · Real-Time · Builds in Public"
+    cv_footer = "Curriculum vitae"
+    letter_footer = "Cover letter"
